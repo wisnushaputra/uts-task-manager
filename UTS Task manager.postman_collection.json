@@ -1,0 +1,147 @@
+{
+  "info": {
+    "_postman_id": "20ca7fce-8c33-4983-b5cd-77ddfbacf671",
+    "name": "UTS Task manager",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51963393",
+    "_collection_link": "https://go.postman.co/collection/51963393-20ca7fce-8c33-4983-b5cd-77ddfbacf671?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Test halaman utama",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Tambah data",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "test ",
+              "description": "upload",
+              "type": "text",
+              "uuid": "376d7813-fc90-42e4-a495-a63da2589025"
+            },
+            {
+              "key": "description",
+              "value": "berhasil melakukan test",
+              "description": "upload",
+              "type": "text",
+              "uuid": "f6cec118-20a3-4739-a432-ad72ab4b1bfd"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "mengambil data",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "http://localhost:3000/tasks",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tasks"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Mengupdate data",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"is_completed\": true,\r\n    \"description\": \"Menguji endpoint API untuk persiapan ujian (SELESAI)\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/tasks/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tasks",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Menghapus data",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"is_completed\": true,\r\n    \"description\": \"Menguji endpoint API untuk persiapan ujian (SELESAI)\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/tasks/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "tasks",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
